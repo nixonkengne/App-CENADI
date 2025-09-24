@@ -1,0 +1,37 @@
+name: appgestperscenadi
+description: Application de gestion de présence avec authentification biométrique
+publish_to: 'none' # projet local
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Localisations et gestion des dates
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # Authentification biométrique (empreinte digitale + Face ID)
+  local_auth: ^2.1.6
+
+  # Caméra (utile pour reconnaissance faciale via IA ou API)
+  camera: ^0.11.0+1
+
+  # Icônes & widgets supplémentaires
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/

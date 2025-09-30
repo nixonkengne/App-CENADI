@@ -1,37 +1,57 @@
-name: appgestperscenadi
-description: Application de gestion de présence avec authentification biométrique
-publish_to: 'none' # projet local
-
-version: 1.0.0+1
+name: cenadi_app
+description: Application de gestion de présence CENADI avec graphiques et congés
+publish_to: 'none'
+version: 2.0.0+2
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
+  sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
 
-  # Localisations et gestion des dates
+  # UI & Icons
+  cupertino_icons: ^1.0.2
   flutter_localizations:
     sdk: flutter
+
+  # Gestion d'état & Navigation
+  provider: ^6.1.1
+
+  # HTTP & API
+  http: ^1.1.0
+
+  # Stockage local
+  shared_preferences: ^2.2.2
+
+  # Authentification
+  local_auth: ^2.1.7
+
+  # Géolocalisation
+  geolocator: ^10.1.0
+
+  # Connectivité
+  connectivity_plus: ^5.0.2
+
+  # Dates & Formatage - VERSION CORRIGÉE
   intl: ^0.20.2
 
-  # Authentification biométrique (empreinte digitale + Face ID)
-  local_auth: ^2.1.6
+  # GRAPHIQUES
+  fl_chart: ^0.65.0
 
-  # Caméra (utile pour reconnaissance faciale via IA ou API)
-  camera: ^0.11.0+1
+  # Calendrier pour les congés
+  table_calendar: ^3.0.9
 
-  # Icônes & widgets supplémentaires
-  cupertino_icons: ^1.0.8
+  # Animations
+  animations: ^2.0.8
+
+  # Icônes supplémentaires
+  font_awesome_flutter: ^10.6.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^3.0.2
+  flutter_lints: ^3.0.0
 
 flutter:
   uses-material-design: true
-
-  assets:
-    - assets/
